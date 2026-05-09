@@ -1,0 +1,13 @@
+{
+  "manifest_version": 1,
+  "id": "contact",
+  "name": "Contact form",
+  "description": "Visitor-facing contact form that emails the site admin via dsgo.email.send. No SMTP setup required for the app itself: the bridge routes through wp_mail.",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "isolation": "iframe",
+  "display": { "modes": ["page"], "default": "page" },
+  "permissions": { "read": ["email"], "write": [] },
+  "email": { "recipients": ["admin"] },
+  "runtime": { "sandbox": "strict", "external_origins": [] }
+}
