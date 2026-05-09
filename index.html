@@ -2,36 +2,80 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Contact</title>
+    <title>Correspondence</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
     <main class="page">
-        <header class="hero">
-            <h1>Get in touch</h1>
-            <p class="lede">Drop us a note and we'll reply by email.</p>
-        </header>
-        <form id="form" class="form" novalidate>
-            <div class="field">
-                <label for="name">Your name</label>
-                <input id="name" name="name" type="text" required autocomplete="name">
-            </div>
-            <div class="field">
-                <label for="email">Your email</label>
-                <input id="email" name="email" type="email" required autocomplete="email">
-            </div>
-            <div class="field">
-                <label for="subject">Subject</label>
-                <input id="subject" name="subject" type="text" required maxlength="200">
-            </div>
-            <div class="field">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="6" required></textarea>
-            </div>
-            <button id="submit" type="submit" class="btn btn--primary">Send message</button>
-            <p id="status" class="status" role="status" aria-live="polite"></p>
-        </form>
+        <article class="card">
+            <div class="card__deckle card__deckle--top" aria-hidden="true"></div>
+            <header class="hero">
+                <p class="hero__eyebrow">No. 14 · Correspondence</p>
+                <h1 class="hero__display">
+                    <span class="hero__line">Send</span>
+                    <span class="hero__script">a note,</span>
+                    <span class="hero__line">we'll write back.</span>
+                </h1>
+                <p class="hero__lede">A small form. A real reply. We read everything that lands here, usually within a working day.</p>
+                <div class="hero__rule" aria-hidden="true">
+                    <span></span>
+                    <em>·</em>
+                    <span></span>
+                </div>
+            </header>
+            <form id="form" class="form" novalidate>
+                <div class="grid">
+                    <div class="field field--half">
+                        <label for="name">
+                            <span class="field__num">i.</span>
+                            Your name
+                        </label>
+                        <input id="name" name="name" type="text" required autocomplete="name" placeholder="As you'd like to be addressed">
+                    </div>
+                    <div class="field field--half">
+                        <label for="email">
+                            <span class="field__num">ii.</span>
+                            Your email
+                        </label>
+                        <input id="email" name="email" type="email" required autocomplete="email" placeholder="where.we@can.write-back.to">
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="subject">
+                        <span class="field__num">iii.</span>
+                        Subject of the letter
+                    </label>
+                    <input id="subject" name="subject" type="text" required maxlength="200" placeholder="In a few words…">
+                </div>
+                <div class="field">
+                    <label for="message">
+                        <span class="field__num">iv.</span>
+                        The message
+                    </label>
+                    <textarea id="message" name="message" rows="8" required placeholder="Take your time."></textarea>
+                </div>
+                <div class="signoff">
+                    <span class="signoff__line" aria-hidden="true"></span>
+                    <span class="signoff__text">Sincerely,</span>
+                    <span class="signoff__line" aria-hidden="true"></span>
+                </div>
+                <div class="actions">
+                    <button id="submit" type="submit" class="btn btn--primary">
+                        <span class="btn__seal" aria-hidden="true">M</span>
+                        <span>Send the letter</span>
+                        <span class="btn__arrow" aria-hidden="true">→</span>
+                    </button>
+                    <p id="status" class="status" role="status" aria-live="polite"></p>
+                </div>
+            </form>
+            <div class="card__deckle card__deckle--bottom" aria-hidden="true"></div>
+        </article>
+        <footer class="endmark" aria-hidden="true">
+            <span>·</span>
+            <span class="endmark__text">DSGo Apps · Letterhead · Edition 2026</span>
+            <span>·</span>
+        </footer>
     </main>
     <script src="./app.js" defer></script>
 </body>
